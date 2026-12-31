@@ -16,8 +16,8 @@
     "@sveltejs/kit": ">=1"
   },
   "devDependencies": {
-    "jsdom": "^31.0.1",
-    "vitest": "^5.0.5"
+    "jsdom": "^31.3.0",
+    "vitest": "^5.1.2"
   },
   "scripts": {
     "test": "vitest run"
